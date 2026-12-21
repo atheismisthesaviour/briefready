@@ -1,26 +1,102 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --br-canvas: #eaeaea;
+  --br-surface: #f7f7f7;
+  --br-surface-strong: #ffffff;
+  --br-ink: #171717;
+  --br-ink-muted: #525252;
+  --br-ink-subtle: #666666;
+  --br-contrast: #141414;
+  --br-border: #bdbdbd;
+  --br-border-soft: #d4d4d4;
+  --br-accent: #ff762b;
+  --br-accent-hover: #e8641c;
+
+  /* Restrained semantic status tokens */
+  --br-confirmed-fg: #18573f;
+  --br-confirmed-bg: #e5efe9;
+  --br-confirmed-dot: #1f6b4e;
+
+  --br-unclear-fg: #854600;
+  --br-unclear-bg: #f6ede0;
+  --br-unclear-dot: #b56200;
+
+  --br-missing-fg: #1b456d;
+  --br-missing-bg: #e6eef5;
+  --br-missing-dot: #23598c;
+
+  --br-excluded-fg: #663036;
+  --br-excluded-bg: #f3e8e9;
+  --br-excluded-dot: #864149;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-canvas: var(--br-canvas);
+  --color-surface: var(--br-surface);
+  --color-surface-strong: var(--br-surface-strong);
+  --color-ink: var(--br-ink);
+  --color-ink-muted: var(--br-ink-muted);
+  --color-ink-subtle: var(--br-ink-subtle);
+  --color-contrast: var(--br-contrast);
+  --color-grid-border: var(--br-border);
+  --color-grid-soft: var(--br-border-soft);
+  --color-accent: var(--br-accent);
+  --color-accent-hover: var(--br-accent-hover);
+
+  --color-confirmed-fg: var(--br-confirmed-fg);
+  --color-confirmed-bg: var(--br-confirmed-bg);
+  --color-confirmed-dot: var(--br-confirmed-dot);
+  --color-unclear-fg: var(--br-unclear-fg);
+  --color-unclear-bg: var(--br-unclear-bg);
+  --color-unclear-dot: var(--br-unclear-dot);
+  --color-missing-fg: var(--br-missing-fg);
+  --color-missing-bg: var(--br-missing-bg);
+  --color-missing-dot: var(--br-missing-dot);
+  --color-excluded-fg: var(--br-excluded-fg);
+  --color-excluded-bg: var(--br-excluded-bg);
+  --color-excluded-dot: var(--br-excluded-dot);
+
+  --font-display: var(--font-chakra-petch), "Chakra Petch", system-ui, sans-serif;
+  --font-sans: var(--font-geist-sans), "Geist", system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), "Geist Mono", ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: var(--br-canvas);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--br-canvas);
+  color: var(--br-ink);
+  font-family: var(--font-geist-sans), "Geist", system-ui, sans-serif;
+  overflow-x: clip;
+}
+
+/* Signature chamfered bottom-right corner inspired by architectural drafting tags */
+.btn-chamfer {
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - 10px),
+    calc(100% - 10px) 100%,
+    0 100%
+  );
+}
+
+.btn-chamfer:focus-visible {
+  outline: 2px solid var(--br-ink);
+  outline-offset: -4px;
+}
+
+.btn-chamfer-sm {
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - 7px),
+    calc(100% - 7px) 100%,
+    0 100%
+  );
 }
