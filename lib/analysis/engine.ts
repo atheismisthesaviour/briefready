@@ -256,8 +256,17 @@ export function analyzeClientRequest(input: ClientRequestInput): AnalysisResult 
   const segments = splitIntoSegments(source);
   const clauses = segments.flatMap(splitIntoClauses);
 
-  for (const clause of clauses) {
+  for (const rawClause of clauses) {
+    // Drop a leading greeting ("Hi,", "Hello team,") while keeping offsets exact.
+    const greeting =
+      rawClause.text.match(/^(?:hi|hello|hey|dear)(?:\s+\w+)?\s*[,!:]\s*/i)?.[0] ?? "";
+    const clause = {
+      ...rawClause,
+      text: rawClause.text.slice(greeting.length),
+      start: rawClause.start + greeting.length,
+    };
     const text = clause.text;
+    if (!text) continue;
     // Skip very short greetings/filler that carry no requirement signal.
     if (/^(?:hi|hello|hey|thanks|thank you|regards|best)[,!\s]*$/i.test(text)) {
       continue;

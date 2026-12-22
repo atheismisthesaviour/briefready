@@ -154,7 +154,7 @@ const PRIVACY_PRINCIPLES = [
   {
     code: "P—03",
     title: "No Unnecessary Collection",
-    body: "Round 1 excludes user accounts, databases, payments, analytics, tracking scripts, and browser localStorage persistence by design.",
+    body: "No account is needed to analyze a request, and the message you paste is not saved or sent to a server.",
     icon: (
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
         <path
@@ -218,7 +218,7 @@ export default function Home() {
                 className="mt-3 max-w-5xl font-display text-[clamp(2rem,4.9vw,4rem)] font-bold uppercase leading-[1.02] tracking-[0.01em] text-ink"
               >
                 Turn messy client requests into{" "}
-                <span className="border-b-4 border-accent">structured</span>{" "}
+                <span className="text-accent">structured</span>{" "}
                 project briefs
               </h1>
             </div>
@@ -457,11 +457,10 @@ export default function Home() {
               <div className="flex flex-col justify-center bg-contrast p-6 text-surface lg:col-span-1 lg:p-8">
                 <span className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.1em] text-accent">
                   <SquareMarker tone="accent" />
-                  <span>Static Preview</span>
+                  <span>Sample</span>
                 </span>
                 <p className="mt-2.5 text-xs leading-relaxed text-surface/80">
-                  Illustrative Phase 1 sample. The live rule-based analyzer is
-                  not implemented yet and will be added in upcoming phases.
+                  An illustrative sample. Try your own message on the Analyze page.
                 </p>
               </div>
             </div>
@@ -499,8 +498,7 @@ export default function Home() {
                 </div>
 
                 <p className="mt-8 border-t border-grid-soft pt-4 font-mono text-[10px] uppercase leading-relaxed tracking-[0.08em] text-ink-subtle">
-                  Note: Core analyzer logic is planned for Phase 2–3 and is not
-                  active in this landing-page build.
+                  Rule-based results are a starting draft. Review them before sharing.
                 </p>
               </div>
 
@@ -553,8 +551,7 @@ export default function Home() {
                   Clear scope starts with the client&rsquo;s exact words
                 </h2>
                 <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-base">
-                  Visit the `/analyze` route placeholder to preview where the
-                  interactive website-development brief builder will live next.
+                  Paste a client message and get an editable website project brief.
                 </p>
               </div>
 
@@ -567,7 +564,7 @@ export default function Home() {
                   <span aria-hidden="true">→</span>
                 </Link>
                 <p className="mt-3 font-mono text-[10px] uppercase tracking-[0.08em] text-surface/70">
-                  Phase 1 placeholder route
+                  Runs in your browser
                 </p>
               </div>
             </div>

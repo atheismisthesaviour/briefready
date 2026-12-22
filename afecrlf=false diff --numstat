@@ -1,0 +1,51 @@
+warning: in the working copy of '.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'AGENTS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/analyze/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/auth/callback/route.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/dashboard/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/globals.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/layout.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/login/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/auth-form.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/briefready-logo.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/grid-decor.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/sample-preview.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/site-footer.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/site-header.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'eslint.config.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/ai/service.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/analysis/engine.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/analysis/index.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/analysis/rules.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/analysis/validator.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/auth/actions.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/auth/session.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/auth/validation.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/database/projects.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/project-types/registry.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/supabase/client.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/supabase/env.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/supabase/proxy.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/supabase/server.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'next.config.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'proxy.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'supabase/README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'supabase/migrations/20261221000001_initial_schema.sql', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'supabase/migrations/20261221000002_rls_policies.sql', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'supabase/seed.sql', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/analysis-and-validation.test.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tsconfig.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'types/analysis.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'types/database.ts', LF will be replaced by CRLF the next time Git touches it
+5	67	app/analyze/page.tsx
+3	6	app/dashboard/page.tsx
+7	10	app/page.tsx
+2	4	components/auth-form.tsx
+5	5	components/site-footer.tsx
+10	1	lib/analysis/engine.ts
+14	46	supabase/README.md

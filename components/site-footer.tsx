@@ -33,7 +33,7 @@ export function SiteFooter() {
             </li>
             <li>
               <Link href="/#example" className="hover:text-accent-hover transition-colors">
-                Static Preview
+                Sample
               </Link>
             </li>
             <li>
@@ -50,8 +50,8 @@ export function SiteFooter() {
           </p>
           <ul className="mt-4 space-y-2 text-sm text-ink-muted">
             <li>Website Development only</li>
-            <li>Deterministic, rule-based logic (planned)</li>
-            <li>No accounts, database, or AI APIs</li>
+            <li>Deterministic, rule-based logic</li>
+            <li>No AI APIs</li>
           </ul>
         </div>
 
@@ -61,7 +61,7 @@ export function SiteFooter() {
               Workspace
             </p>
             <p className="mt-4 text-sm text-ink-muted">
-              Phase 1 landing page preview. Analyzer workspace is scheduled next.
+              Turn a client message into an editable brief.
             </p>
           </div>
           <div className="mt-5">
@@ -78,7 +78,7 @@ export function SiteFooter() {
 
       {/* Meta strip */}
       <div className="flex flex-col gap-2 border-b border-grid-border bg-canvas px-6 py-3.5 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-muted sm:flex-row sm:items-center sm:justify-between lg:px-8">
-        <span>BriefReady — Round 1 Build (Phase 1)</span>
+        <span>BriefReady — Round 1 Build</span>
         <span>Website Development Briefing Tool</span>
       </div>
 

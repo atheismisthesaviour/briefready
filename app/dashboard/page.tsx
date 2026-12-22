@@ -20,16 +20,13 @@ async function DashboardContent() {
       <div className="border border-grid-border bg-surface p-8 sm:p-10">
         <p className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.1em] text-unclear-fg">
           <SquareMarker tone="accent" />
-          <span>Backend Setup Pending</span>
+          <span>Saved projects</span>
         </p>
         <h1 className="mt-3 font-display text-3xl font-bold uppercase text-ink">
-          Connect Supabase to Enable Saved Projects
+          Saved projects are not available yet
         </h1>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-muted">
-          The Supabase clients, SQL migrations, RLS policies, auth actions, and
-          transactional persistence layer are ready. Add your credentials to{" "}
-          <code>.env.local</code> following <code>supabase/README.md</code> to
-          activate authentication and saved projects.
+          You can still analyze a client request and copy the brief.
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
           <Link

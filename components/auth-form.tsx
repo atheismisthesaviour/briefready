@@ -67,12 +67,10 @@ export function AuthForm({ supabaseConfigured, nextPath }: AuthFormProps) {
         {!supabaseConfigured && (
           <div className="mb-6 border border-unclear-dot/40 bg-unclear-bg p-4 text-xs leading-relaxed text-unclear-fg">
             <p className="font-mono font-medium uppercase tracking-[0.06em]">
-              Supabase Not Connected Yet
+              Sign-in is not available yet
             </p>
             <p className="mt-1">
-              Copy <code>.env.example</code> to <code>.env.local</code>, add your
-              Supabase project URL and publishable/anon key, and run the SQL
-              migrations in <code>supabase/migrations/</code>.
+              You can analyze a request without an account.
             </p>
           </div>
         )}
