@@ -71,6 +71,32 @@ test("engine analyzes realistic Website Development request with valid verified 
   assert.ok(result.clarificationQuestions.length >= 3, "Expected targeted clarification questions");
 });
 
+test("engine preserves explicit colour preferences as confirmed design requirements", () => {
+  const text =
+    "We need a new 5-page website for our furniture studio. Also use blue tone in the front page.";
+
+  const result = analyzeClientRequest({
+    text,
+    projectType: "website_development",
+  });
+
+  const blueRequirement = result.requirements.find(
+    (r) => r.originalQuote === "Also use blue tone in the front page."
+  );
+
+  assert.ok(blueRequirement, "Expected the blue-tone sentence to be extracted");
+  assert.equal(blueRequirement.classification, "confirmed");
+  assert.equal(blueRequirement.topic, "design_preferences");
+  assert.equal(
+    text.slice(blueRequirement.sourceStartOffset!, blueRequirement.sourceEndOffset!),
+    "Also use blue tone in the front page."
+  );
+  assert.ok(
+    result.brief.confirmedScope.includes("Also use blue tone in the front page.")
+  );
+  assert.equal(result.validation.isValid, true, JSON.stringify(result.validation.issues));
+});
+
 test("engine extracts bullet lists, firm dates, budgets, and negations accurately", () => {
   const text = [
     "We need a redesign of our clinic site live by March 15.",
