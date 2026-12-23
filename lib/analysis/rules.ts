@@ -80,6 +80,11 @@ export const VAGUE_TERMS: Array<{ pattern: RegExp; term: string; question: strin
   },
 ];
 
+/** Explicit visual choices are requirements, not vague style adjectives. */
+export const DESIGN_PREFERENCE_PATTERNS: RegExp[] = [
+  /\b(?:use|apply|keep|prefer|choose|stick\s+to)\b[^.!?]{0,100}\b(?:red|blue|green|yellow|orange|purple|violet|pink|black|white|grey|gray|beige|brown|navy|teal|cyan|magenta|gold|silver|pastel|monochrome|earthy|warm|cool|#[0-9a-f]{3,8})\b/i,
+];
+
 export const POSITIVE_COMMITMENT_PATTERNS: RegExp[] = [
   /\b(?:we\s+)?(?:need|require|want)\s+(?:a|an|the|to|\d)/i,
   /\bmust\s+(?:include|have|support|be)\b/i,
