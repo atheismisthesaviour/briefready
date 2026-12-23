@@ -14,6 +14,7 @@ import {
   BUDGET_PATTERN,
   CONDITIONAL_PATTERNS,
   DEADLINE_PATTERNS,
+  DESIGN_PREFERENCE_PATTERNS,
   DELIVERABLE_KEYWORDS,
   NEGATION_PATTERNS,
   PAGE_COUNT_PATTERN,
@@ -275,7 +276,9 @@ export function analyzeClientRequest(input: ClientRequestInput): AnalysisResult 
     const isNegated = matchesAny(text, NEGATION_PATTERNS);
     const isConditional = matchesAny(text, CONDITIONAL_PATTERNS);
     const vagueMatches = VAGUE_TERMS.filter((v) => v.pattern.test(text));
-    const hasPositiveCommitment = matchesAny(text, POSITIVE_COMMITMENT_PATTERNS);
+    const isDesignPreference = matchesAny(text, DESIGN_PREFERENCE_PATTERNS);
+    const hasPositiveCommitment =
+      matchesAny(text, POSITIVE_COMMITMENT_PATTERNS) || isDesignPreference;
     const mentionsDeliverable = DELIVERABLE_KEYWORDS.some((d) =>
       d.pattern.test(text)
     );
@@ -350,10 +353,12 @@ export function analyzeClientRequest(input: ClientRequestInput): AnalysisResult 
         confidence: hasPositiveCommitment ? 0.9 : 0.78,
         origin: "deterministic",
         userEdited: false,
-        reason: clause.isListItem
-          ? "Explicit list item in client request."
-          : "Explicit positive requirement phrasing detected.",
-        topic: "features",
+        reason: isDesignPreference
+          ? "Explicit visual or colour preference stated by the client."
+          : clause.isListItem
+            ? "Explicit list item in client request."
+            : "Explicit positive requirement phrasing detected.",
+        topic: isDesignPreference ? "design_preferences" : "features",
       });
 
       // Match concrete deliverables only from non-negated, non-conditional clauses.
